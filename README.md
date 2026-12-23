@@ -1,1 +1,1 @@
-# cryptowatch.
+# CryptoWatch - Cryptocurrency Market Sentiment Tracker
